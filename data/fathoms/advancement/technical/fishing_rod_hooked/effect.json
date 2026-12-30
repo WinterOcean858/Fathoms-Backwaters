@@ -1,0 +1,75 @@
+{
+  "criteria": {
+    "aberration": {
+      "trigger": "minecraft:fishing_rod_hooked",
+      "conditions": {
+        "item": {
+          "predicates": {
+            "minecraft:custom_data": {
+              "fathoms": {
+                "fish": {
+                "aberration": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "fake_aberration": {
+      "trigger": "minecraft:fishing_rod_hooked",
+      "conditions": {
+        "item": {
+          "predicates": {
+            "minecraft:custom_data": {
+              "fathoms": {
+                "id": "blue_lobster"
+              }
+            }
+          }
+        }
+      }
+    },
+    "gilded": {
+      "trigger": "minecraft:fishing_rod_hooked",
+      "conditions": {
+        "item": {
+          "predicates": {
+            "minecraft:custom_data": {
+              "fathoms": {
+                "fish": {
+                  "gilded": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "gildgill": {
+      "trigger": "minecraft:fishing_rod_hooked",
+      "conditions": {
+        "item": {
+          "predicates": {
+            "minecraft:custom_data": {
+              "fathoms": {
+                "id": "gildgill"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "aberration",
+      "fake_aberration",
+      "gilded",
+      "gildgill"
+    ]
+  ],
+  "rewards": {
+    "function": "fathoms:item/fishing_rod/reel/effect"
+  }
+}

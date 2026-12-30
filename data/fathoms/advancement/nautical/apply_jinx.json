@@ -1,0 +1,57 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:enchanted_book",
+      "components": {
+        "minecraft:item_model": "fathoms:tome",
+        "minecraft:custom_model_data": {
+          "strings": [
+            "mystic"
+          ]
+        }
+      }
+    },
+    "title": {
+      "translate": "advancements.fathoms.nautical.apply_jinx.title"
+    },
+    "description": [
+      {
+        "translate": "advancements.fathoms.nautical.apply_jinx.description"
+      },
+      "\n\n",
+      [
+        {
+          "text": "0 ",
+          "color": "white",
+          "font": "fathoms:icon"
+        },
+        {
+          "translate": "ui.fathoms.title",
+          "color": "white",
+          "font": "fathoms:tooltip"
+        }
+      ]
+    ],
+    "frame": "goal",
+    "hidden": false
+  },
+  "parent": "fathoms:nautical/open_coffer",
+  "criteria": {
+    "turtle_helmet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "minecraft:enchantments": [
+                {
+                  "enchantments": "#fathoms:jinx"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

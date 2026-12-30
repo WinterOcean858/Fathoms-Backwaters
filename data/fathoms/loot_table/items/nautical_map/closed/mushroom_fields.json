@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "fathoms:items/nautical_map/closed/base"
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:set_name",
+          "target": "item_name",
+          "name": {
+            "translate": "item.fathoms.mushroom_fields_map"
+          }
+        },
+        {
+          "function": "minecraft:set_custom_data",
+          "tag": {
+            "thallium": {
+              "grab_bag": {
+                "loot_table": "fathoms:items/nautical_map/open/mushroom_fields"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+$summon minecraft:item ~ ~0.5 ~ {Age:0s,Health:5s,PickupDelay:0s,Item:$(item)}

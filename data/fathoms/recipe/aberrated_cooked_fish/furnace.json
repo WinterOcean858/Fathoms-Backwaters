@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredient": "minecraft:salmon",
+  "result": {
+    "id": "minecraft:cooked_salmon",
+    "components": {
+      "minecraft:item_name": {
+        "translate": "item.fathoms.aberrated_cooked_fish"
+      },
+      "minecraft:lore": [
+        [
+          {
+            "text": "0 ",
+            "color": "white",
+            "font": "fathoms:icon",
+            "italic": false
+          },
+          {
+            "translate": "ui.fathoms.title",
+            "color": "white",
+            "font": "fathoms:tooltip",
+            "italic": false
+          }
+        ]
+      ],
+      "minecraft:custom_data": {
+        "fathoms": {
+          "id": "aberrated_cooked_fish"
+        }
+      },
+      "minecraft:item_model": "fathoms:aberrated_cooked_fish",
+      "minecraft:tooltip_style": "fathoms:fathoms",
+      "minecraft:rarity": "common",
+      "minecraft:food": {
+        "can_always_eat": true,
+        "nutrition": 3,
+        "saturation": 2
+      },
+      "minecraft:consumable": {
+        "sound": {
+          "sound_id": "fathoms:entity.generic.eat.crispy",
+          "range": 1
+        }
+      }
+    }
+  }
+}

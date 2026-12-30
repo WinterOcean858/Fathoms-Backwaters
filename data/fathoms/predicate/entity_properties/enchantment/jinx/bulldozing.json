@@ -1,0 +1,18 @@
+{
+  "condition": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "equipment": {
+      "mainhand": {
+        "items": "#fathoms:enchantable/jinx/bulldozing",
+        "predicates": {
+          "minecraft:enchantments": [
+            {
+              "enchantments": "fathoms:jinx/bulldozing"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

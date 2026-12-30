@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:poisonous_potato",
+      "components": {
+        "minecraft:item_model": "fathoms:gastronomicon"
+      }
+    },
+    "title": {
+      "translate": "advancements.fathoms.nautical.make_a_bad_decision.title"
+    },
+    "description": [
+      {
+        "translate": "advancements.fathoms.nautical.make_a_bad_decision.description"
+      },
+	  "\n\n",
+	  [
+	    {
+          "text": "0 ",
+		  "color": "white",
+		  "font": "fathoms:icon"
+        },
+        {
+          "translate": "ui.fathoms.title",
+          "color": "white",
+		  "font": "fathoms:tooltip"
+        }
+	  ]
+    ],
+    "frame": "goal",
+    "hidden": true
+  },
+  "parent": "fathoms:nautical/catch_all_fish",
+  "criteria": {
+    "impossible": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

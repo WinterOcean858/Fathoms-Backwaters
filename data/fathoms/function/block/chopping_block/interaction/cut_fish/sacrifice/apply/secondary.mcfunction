@@ -1,0 +1,3 @@
+$execute store result score #fathoms.essence.$(essence) fathoms.dummy run data get entity @s item.components."minecraft:custom_data".fathoms.essences.$(essence)
+$scoreboard players add #fathoms.essence.$(essence) fathoms.dummy 1
+$execute store result entity @s item.components."minecraft:custom_data".fathoms.essences.$(essence) int 1 run scoreboard players get #fathoms.essence.$(essence) fathoms.dummy

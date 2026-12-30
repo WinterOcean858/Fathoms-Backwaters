@@ -1,0 +1,3 @@
+execute if entity @s[tag=fathoms.block.chopping_block.has_aberration] run function fathoms:block/chopping_block/effects/aberration
+execute if predicate thallium:random_chance/30 if entity @s[tag=fathoms.block.chopping_block.has_gilded_fish] run function fathoms:block/chopping_block/effects/gilded
+execute if entity @s[tag=fathoms.block.chopping_block.has_unbound_caesarmaw] unless block ~ ~-1 ~ #minecraft:wool unless block ~ ~-2 ~ #minecraft:wool unless block ~ ~-3 ~ #minecraft:wool run playsound fathoms:item.fish.caesarmaw.ambient block @a[distance=..4] ~ ~ ~ 0.25

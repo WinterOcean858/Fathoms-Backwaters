@@ -1,0 +1,108 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:tropical_fish"
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:set_components",
+          "components": {
+            "minecraft:item_name": {
+              "translate": "item.fathoms.minnow"
+            },
+            "minecraft:lore": [
+              [
+                {
+                  "text": "0 ",
+                  "color": "white",
+                  "font": "fathoms:icon",
+                  "italic": false
+                },
+                {
+                  "translate": "ui.fathoms.title",
+                  "color": "white",
+                  "font": "fathoms:tooltip",
+                  "italic": false
+                }
+              ],
+              {
+                "translate": "item.fathoms.minnow.description",
+                "color": "dark_gray",
+                "italic": true
+              },
+              "",
+              {
+                "translate": "item.modifiers.hand",
+                "color": "gray",
+                "italic": false
+              },
+              {
+                "translate": "attribute.modifier.equals.1",
+                "italic": false,
+                "color": "#42a2b6",
+                "with": [
+                  " 50",
+                  {
+                    "translate": "attribute.fathoms.bait_consumption_chance"
+                  }
+                ]
+              },
+              {
+                "translate": "attribute.modifier.plus.0",
+                "italic": false,
+                "color": "#42a2b6",
+                "with": [
+                  "1",
+                  {
+                    "translate": "attribute.fathoms.fish_chance"
+                  }
+                ]
+              },
+              {
+                "translate": "attribute.fathoms.allows_night_fish",
+                "color": "#42a2b6",
+                "italic": false
+              }
+            ],
+            "minecraft:custom_data": {
+              "fathoms": {
+                "id": "minnow",
+				"bait": {
+				  "sound": "fathoms:item.fishing_rod.cast.bait",
+				  "consumption_chance": 0.5
+				}
+              },
+              "smithed": {
+                "ignore": {
+                  "functionality": true,
+                  "crafting": true
+                }
+              }
+            },
+            "minecraft:item_model": "fathoms:fish/minnow",
+            "minecraft:tooltip_style": "fathoms:fathoms",
+            "minecraft:rarity": "common",
+            "minecraft:consumable": {
+              "consume_seconds": 0.8
+            },
+            "minecraft:food": {
+              "nutrition": 2,
+              "saturation": 4,
+              "can_always_eat": false
+            }
+          }
+        },
+        {
+          "function": "minecraft:reference",
+          "name": "fathoms:fish/root"
+        }
+      ]
+    }
+  ]
+}

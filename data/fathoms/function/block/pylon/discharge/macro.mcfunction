@@ -1,0 +1,1 @@
+$damage @s $(value) fathoms:pylon by @n[distance=..4,type=minecraft:item_display,tag=fathoms.block.pylon,nbt={UUID:$(uuid)}]

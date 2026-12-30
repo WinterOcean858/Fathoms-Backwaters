@@ -1,0 +1,86 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "w": "#minecraft:planks",
+    "i": "minecraft:ink_sac",
+    "p": "minecraft:paper"
+  },
+  "pattern": [
+    "ip ",
+    "ww ",
+    "ww "
+  ],
+  "result": {
+    "id": "minecraft:furnace",
+    "components": {
+      "minecraft:item_name": {
+        "translate": "item.fathoms.calligraphy_table"
+      },
+      "minecraft:lore": [
+        [
+          {
+            "text": "0 ",
+            "color": "white",
+            "font": "fathoms:icon",
+            "italic": false
+          },
+          {
+            "translate": "ui.fathoms.title",
+            "color": "white",
+            "font": "fathoms:tooltip",
+            "italic": false
+          }
+        ],
+        {
+          "translate": "item.fathoms.calligraphy_table.description.1",
+          "with": [
+            {
+              "translate": "item.fathoms.calligraphy_table.description.2",
+              "color": "#a6d0b9",
+              "italic": false
+            }
+          ],
+          "color": "gray",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "fathoms": {
+          "id": "calligraphy_table"
+        },
+        "smithed": {
+          "ignore": {
+            "functionality": 1,
+            "crafting": 1
+          }
+        }
+      },
+      "minecraft:item_model": "fathoms:calligraphy_table",
+      "minecraft:tooltip_style": "fathoms:fathoms",
+      "minecraft:rarity": "common",
+      "minecraft:container": [
+        {
+          "slot": 0,
+          "item": {
+            "id": "minecraft:stone",
+            "components": {
+              "minecraft:custom_data": {
+                "thallium": {
+                  "block": {
+                    "id": "calligraphy_table"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:container"
+        ]
+      }
+    }
+  }
+}

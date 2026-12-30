@@ -1,0 +1,124 @@
+{
+  "condition": "minecraft:any_of",
+  "terms": [
+    {
+      "condition": "minecraft:location_check",
+      "offsetY": 0,
+      "predicate": {
+        "structures": "#fathoms:has_fish/wreckfish"
+      }
+    },
+    {
+      "condition": "minecraft:location_check",
+      "offsetY": -4,
+      "predicate": {
+        "structures": "#fathoms:has_fish/wreckfish"
+      }
+    },
+    {
+      "condition": "minecraft:location_check",
+      "offsetY": -8,
+      "predicate": {
+        "structures": "#fathoms:has_fish/wreckfish"
+      }
+    },
+    {
+      "condition": "minecraft:location_check",
+      "offsetY": -12,
+      "predicate": {
+        "structures": "#fathoms:has_fish/wreckfish"
+      }
+    },
+    {
+      "condition": "minecraft:location_check",
+      "offsetY": -16,
+      "predicate": {
+        "structures": "#fathoms:has_fish/wreckfish"
+      }
+    },
+    {
+      "condition": "minecraft:location_check",
+      "offsetY": -20,
+      "predicate": {
+        "structures": "#fathoms:has_fish/wreckfish"
+      }
+    },
+    {
+      "condition": "minecraft:location_check",
+      "offsetY": -24,
+      "predicate": {
+        "structures": "#fathoms:has_fish/wreckfish"
+      }
+    },
+    {
+      "condition": "minecraft:location_check",
+      "offsetY": -28,
+      "predicate": {
+        "structures": "#fathoms:has_fish/wreckfish"
+      }
+    },
+    {
+      "condition": "minecraft:location_check",
+      "offsetY": -32,
+      "predicate": {
+        "structures": "#fathoms:has_fish/wreckfish"
+      }
+    },
+    {
+      "condition": "minecraft:location_check",
+      "offsetY": -36,
+      "predicate": {
+        "structures": "#fathoms:has_fish/wreckfish"
+      }
+    },
+    {
+      "condition": "minecraft:location_check",
+      "offsetY": -40,
+      "predicate": {
+        "structures": "#fathoms:has_fish/wreckfish"
+      }
+    },
+    {
+      "condition": "minecraft:location_check",
+      "offsetY": -44,
+      "predicate": {
+        "structures": "#fathoms:has_fish/wreckfish"
+      }
+    },
+    {
+      "condition": "minecraft:location_check",
+      "offsetY": -48,
+      "predicate": {
+        "structures": "#fathoms:has_fish/wreckfish"
+      }
+    },
+    {
+      "condition": "minecraft:location_check",
+      "offsetY": -52,
+      "predicate": {
+        "structures": "#fathoms:has_fish/wreckfish"
+      }
+    },
+    {
+      "condition": "minecraft:location_check",
+      "offsetY": -56,
+      "predicate": {
+        "structures": "#fathoms:has_fish/wreckfish"
+      }
+    },
+    {
+      "condition": "minecraft:location_check",
+      "offsetY": -60,
+      "predicate": {
+        "structures": "#fathoms:has_fish/wreckfish"
+      }
+    },
+    {
+      "condition": "minecraft:location_check",
+      "offsetY": -64,
+      "predicate": {
+        "structures": "#fathoms:has_fish/wreckfish"
+      }
+    }
+  ]
+}

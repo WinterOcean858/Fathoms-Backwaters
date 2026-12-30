@@ -1,0 +1,1 @@
+stopsound @s ambient fathoms:ambient.rocky_waters.loop

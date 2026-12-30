@@ -1,0 +1,72 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:book"
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:set_components",
+          "components": {
+            "minecraft:item_name": {
+              "translate": "item.fathoms.mystic_tome"
+            },
+            "minecraft:lore": [
+              [
+                {
+                  "text": "0 ",
+                  "color": "white",
+                  "font": "fathoms:icon",
+                  "italic": false
+                },
+                {
+                  "translate": "ui.fathoms.title",
+                  "color": "white",
+                  "font": "fathoms:tooltip",
+                  "italic": false
+                }
+              ],
+              {
+                "translate": "ui.fathoms.encoded",
+                "color": "#d45353",
+                "italic": true
+              }
+            ],
+            "minecraft:custom_data": {
+              "fathoms": {
+                "id": "tome",
+                "decodable": {
+                  "decoded": false,
+                  "xp": 30,
+                  "loot_table": "fathoms:gameplay/messages_in_bottles/illegal"
+                }
+              },
+              "smithed": {
+                "ignore": {
+                  "functionality": true,
+                  "crafting": true
+                }
+              }
+            },
+            "minecraft:item_model": "fathoms:tome",
+            "minecraft:custom_model_data": {
+              "strings": [
+                "mystic"
+              ]
+            },
+            "minecraft:tooltip_style": "fathoms:fathoms",
+            "!minecraft:consumable": {},
+            "minecraft:rarity": "uncommon",
+            "minecraft:enchantment_glint_override": false,
+            "minecraft:max_stack_size": 1
+          }
+        }
+      ]
+    }
+  ]
+}

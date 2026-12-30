@@ -1,0 +1,25 @@
+{
+  "condition": "minecraft:any_of",
+  "terms": [
+    {
+      "condition": "minecraft:all_of",
+      "terms": [
+        {
+          "condition": "minecraft:inverted",
+          "term": {
+            "condition": "minecraft:reference",
+            "name": "thallium:entity_properties/sprinting"
+          }
+        },
+        {
+          "condition": "minecraft:reference",
+          "name": "thallium:entity_properties/is_on_ground"
+        }
+      ]
+    },
+    {
+      "condition": "minecraft:reference",
+      "name": "thallium:location_check/fluid/water"
+    }
+  ]
+}

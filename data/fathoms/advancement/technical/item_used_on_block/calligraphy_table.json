@@ -1,0 +1,29 @@
+{
+  "criteria": {
+    "interact": {
+      "trigger": "minecraft:default_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "minecraft:barrel",
+                "predicates": {
+                  "minecraft:custom_data": {
+                    "fathoms": {
+                      "id": "calligraphy_table"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "fathoms:block/calligraphy_table/right_click"
+  }
+}

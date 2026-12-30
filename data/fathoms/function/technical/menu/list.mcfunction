@@ -1,0 +1,1 @@
+function thallium:technical/list/hook {namespace:"fathoms",pack_text:[{text:"0 ",color:"white",font:"fathoms:icon"},{translate:"ui.fathoms.title",color:"white",font:"fathoms:tooltip"}],version:{translate:"ui.fathoms.version"},version_title:{translate:"ui.fathoms.update",color:"#ff2e88",font:"thallium:5"}}

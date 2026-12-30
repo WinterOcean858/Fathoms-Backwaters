@@ -1,0 +1,147 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_axe"
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:set_components",
+          "components": {
+            "minecraft:item_name": {
+              "translate": "item.fathoms.netherite_ornate_cleaver"
+            },
+            "minecraft:lore": [
+              [
+                {
+                  "text": "0 ",
+                  "color": "white",
+                  "font": "fathoms:icon",
+                  "italic": false
+                },
+                {
+                  "translate": "ui.fathoms.title",
+                  "color": "white",
+                  "font": "fathoms:tooltip",
+                  "italic": false
+                }
+              ],
+              "",
+              {
+                "translate": "item.modifiers.fathoms.cutting_fish",
+                "color": "gray",
+                "italic": false
+              },
+              {
+                "translate": "attribute.modifier.equals.1",
+                "italic": false,
+                "color": "#42a2b6",
+                "with": [
+                  " 20",
+                  {
+                    "translate": "attribute.fathoms.double_chance"
+                  }
+                ]
+              }
+            ],
+            "minecraft:custom_data": {
+              "fathoms": {
+                "id": "netherite_ornate_cleaver"
+              },
+              "valiance": {
+                "weapon": {
+                  "category": "orante_cleaver",
+                  "attack_function": "empty",
+                  "attack_sound": "valiance:item.cleaver.hit",
+                  "equip_sound": "valiance:item.cleaver.equip"
+                }
+              },
+              "smithed": {
+                "ignore": {
+                  "functionality": true,
+                  "crafting": true
+                }
+              }
+            },
+            "minecraft:item_model": "fathoms:ornate_tool/cleaver",
+            "minecraft:custom_model_data": {
+              "strings": [
+                "netherite"
+              ]
+            },
+            "minecraft:tooltip_style": "fathoms:fathoms",
+            "minecraft:rarity": "rare",
+            "minecraft:attribute_modifiers": [
+              {
+                "type": "minecraft:attack_damage",
+                "id": "fathoms:item.netherite_ornate_cleaver.attack_damage",
+                "amount": 8,
+                "operation": "add_value",
+                "slot": "mainhand",
+                "display": {
+                  "type": "override",
+                  "value": {
+                    "translate": "attribute.modifier.equals.0",
+                    "italic": false,
+                    "color": "dark_green",
+                    "with": [
+                      " 9",
+                      {
+                        "translate": "attribute.name.attack_damage"
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "minecraft:attack_speed",
+                "id": "fathoms:item.netherite_ornate_cleaver.attack_speed",
+                "amount": -3,
+                "operation": "add_value",
+                "slot": "mainhand",
+                "display": {
+                  "type": "override",
+                  "value": {
+                    "translate": "attribute.modifier.equals.0",
+                    "italic": false,
+                    "color": "dark_green",
+                    "with": [
+                      " 1",
+                      {
+                        "translate": "attribute.name.attack_speed"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "minecraft:repairable": {
+              "items": "minecraft:netherite_ingot"
+            },
+            "minecraft:tool": {
+              "rules": [
+                {
+                  "blocks": "#minecraft:incorrect_for_diamond_tool",
+                  "correct_for_drops": false
+                },
+                {
+                  "blocks": "#minecraft:mineable/axe",
+                  "speed": 6
+                }
+              ]
+            },
+            "minecraft:weapon": {
+              "item_damage_per_attack": 2,
+              "disable_blocking_for_seconds": 2.5
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

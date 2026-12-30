@@ -1,0 +1,120 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword"
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:set_components",
+          "components": {
+            "minecraft:item_name": {
+              "translate": "item.fathoms.ornate_sacrificial_knife"
+            },
+            "minecraft:lore": [
+              [
+                {
+                  "text": "0 ",
+                  "color": "white",
+                  "font": "fathoms:icon",
+                  "italic": false
+                },
+                {
+                  "translate": "ui.fathoms.title",
+                  "color": "white",
+                  "font": "fathoms:tooltip",
+                  "italic": false
+                }
+              ],
+              "",
+              {
+                "translate": "item.modifiers.fathoms.cutting_fish",
+                "color": "gray",
+                "italic": false
+              },
+              {
+                "translate": "attribute.fathoms.conveys_essence",
+                "color": "#42a2b6",
+                "italic": false
+              }
+            ],
+            "minecraft:custom_data": {
+              "fathoms": {
+                "id": "ornate_sacrificial_knife"
+              },
+              "valiance": {
+                "weapon": {
+                  "category": "orante_sacrificial_knife",
+                  "attack_function": "empty",
+                  "attack_sound": "valiance:item.sacrificial_knife.hit",
+                  "equip_sound": "valiance:item.sacrificial_knife.equip"
+                }
+              },
+              "smithed": {
+                "ignore": {
+                  "functionality": true,
+                  "crafting": true
+                }
+              }
+            },
+            "minecraft:item_model": "fathoms:ornate_tool/sacrificial_knife",
+            "minecraft:tooltip_style": "fathoms:fathoms",
+            "minecraft:rarity": "rare",
+            "minecraft:attribute_modifiers": [
+              {
+                "type": "minecraft:attack_damage",
+                "id": "fathoms:item.ornate_sacrificial_knife.attack_damage",
+                "amount": 6,
+                "operation": "add_value",
+                "slot": "mainhand",
+                "display": {
+                  "type": "override",
+                  "value": {
+                    "translate": "attribute.modifier.equals.0",
+                    "italic": false,
+                    "color": "dark_green",
+                    "with": [
+                      " 7",
+                      {
+                        "translate": "attribute.name.attack_damage"
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "minecraft:attack_speed",
+                "id": "fathoms:item.ornate_sacrificial_knife.attack_speed",
+                "amount": -2.4,
+                "operation": "add_value",
+                "slot": "mainhand",
+                "display": {
+                  "type": "override",
+                  "value": {
+                    "translate": "attribute.modifier.equals.0",
+                    "italic": false,
+                    "color": "dark_green",
+                    "with": [
+                      " 1.6",
+                      {
+                        "translate": "attribute.name.attack_speed"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "minecraft:repairable": {
+              "items": "minecraft:gold_ingot"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

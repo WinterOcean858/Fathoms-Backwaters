@@ -1,0 +1,12 @@
+execute if score @s fathoms.used_item.iron_pickaxe matches 1.. run return run function fathoms:item/enchantment/jinx/bulldozing/start
+execute if score @s fathoms.used_item.diamond_pickaxe matches 1.. run return run function fathoms:item/enchantment/jinx/bulldozing/start
+execute if score @s fathoms.used_item.netherite_pickaxe matches 1.. run return run function fathoms:item/enchantment/jinx/bulldozing/start
+execute if score @s fathoms.used_item.stone_pickaxe matches 1.. run return run function fathoms:item/enchantment/jinx/bulldozing/start
+execute if score @s fathoms.used_item.wooden_pickaxe matches 1.. run return run function fathoms:item/enchantment/jinx/bulldozing/start
+execute if score @s fathoms.used_item.golden_pickaxe matches 1.. run return run function fathoms:item/enchantment/jinx/bulldozing/start
+execute if score @s fathoms.used_item.iron_shovel matches 1.. run return run function fathoms:item/enchantment/jinx/bulldozing/start
+execute if score @s fathoms.used_item.diamond_shovel matches 1.. run return run function fathoms:item/enchantment/jinx/bulldozing/start
+execute if score @s fathoms.used_item.netherite_shovel matches 1.. run return run function fathoms:item/enchantment/jinx/bulldozing/start
+execute if score @s fathoms.used_item.stone_shovel matches 1.. run return run function fathoms:item/enchantment/jinx/bulldozing/start
+execute if score @s fathoms.used_item.wooden_shovel matches 1.. run return run function fathoms:item/enchantment/jinx/bulldozing/start
+execute if score @s fathoms.used_item.golden_shovel matches 1.. run return run function fathoms:item/enchantment/jinx/bulldozing/start

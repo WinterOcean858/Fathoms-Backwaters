@@ -1,0 +1,1 @@
+execute if entity @s[type=minecraft:villager,tag=!tcc.archaeologist] run function fathoms:entity/villager/vanilla/second_clock

@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "consume": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:cooked_salmon",
+          "predicates": {
+            "minecraft:custom_data": {
+              "fathoms": {
+                "id": "aberrated_cooked_fish"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "fathoms:item/aberrated_fish/cooked"
+  }
+}

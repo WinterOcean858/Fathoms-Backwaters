@@ -1,0 +1,53 @@
+{
+    "display": {
+      "icon": {
+        "id": "minecraft:seagrass"
+      },
+      "title": {
+        "translate": "advancements.fathoms.nautical.feed_baby_turtle.title"
+      },
+      "description": [
+        {
+          "translate": "advancements.fathoms.nautical.feed_baby_turtle.description"
+        },
+        "\n\n",
+        [
+          {
+            "text": "0 ",
+            "color": "white",
+            "font": "fathoms:icon"
+          },
+          {
+            "translate": "ui.fathoms.title",
+            "color": "white",
+            "font": "fathoms:tooltip"
+          }
+        ]
+      ],
+      "frame": "task",
+      "hidden": false
+    },
+    "parent": "fathoms:nautical/root",
+    "criteria": {
+    "feed": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "minecraft:turtle",
+              "flags": {
+                "is_baby": true
+              }
+            }
+          }
+        ],
+        "item": {
+          "items": "minecraft:seagrass"
+        }
+      },
+      "trigger": "minecraft:player_interacted_with_entity"
+    }
+  }
+}

@@ -1,0 +1,2 @@
+execute unless entity @s[tag=fathoms.entity.wishing_well.thawed] run fill ~6 ~-16 ~6 ~-6 ~10 ~-6 minecraft:ice replace minecraft:water
+execute if entity @s[tag=fathoms.entity.wishing_well.thawed] run advancement grant @a[distance=..6] only fathoms:nautical/thaw_wishing_well

@@ -1,0 +1,11 @@
+execute if score @s fathoms.jinx.whiplash matches 1..49 run playsound fathoms:enchantment.jinx.whiplash.spark player @a[distance=..16] ~ ~ ~ 0.5 1
+execute if score @s fathoms.jinx.whiplash matches 50..99 run playsound fathoms:enchantment.jinx.whiplash.spark player @a[distance=..16] ~ ~ ~ 0.5 1.1
+execute if score @s fathoms.jinx.whiplash matches 100..149 run playsound fathoms:enchantment.jinx.whiplash.spark player @a[distance=..16] ~ ~ ~ 0.5 1.2
+execute if score @s fathoms.jinx.whiplash matches 150..199 run playsound fathoms:enchantment.jinx.whiplash.spark player @a[distance=..16] ~ ~ ~ 0.5 1.3
+execute if score @s fathoms.jinx.whiplash matches 200..249 run playsound fathoms:enchantment.jinx.whiplash.spark player @a[distance=..16] ~ ~ ~ 0.5 1.4
+execute if score @s fathoms.jinx.whiplash matches 250..299 run playsound fathoms:enchantment.jinx.whiplash.spark player @a[distance=..16] ~ ~ ~ 0.5 1.5
+execute if score @s fathoms.jinx.whiplash matches 300..349 run playsound fathoms:enchantment.jinx.whiplash.spark player @a[distance=..16] ~ ~ ~ 0.5 1.6
+execute if score @s fathoms.jinx.whiplash matches 350..399 run playsound fathoms:enchantment.jinx.whiplash.spark player @a[distance=..16] ~ ~ ~ 0.5 1.7
+execute if score @s fathoms.jinx.whiplash matches 400..449 run playsound fathoms:enchantment.jinx.whiplash.spark player @a[distance=..16] ~ ~ ~ 0.5 1.8
+execute if score @s fathoms.jinx.whiplash matches 450..499 run playsound fathoms:enchantment.jinx.whiplash.spark player @a[distance=..16] ~ ~ ~ 0.5 1.9
+execute if score @s fathoms.jinx.whiplash matches 500.. run playsound fathoms:enchantment.jinx.whiplash.spark player @a[distance=..16] ~ ~ ~ 0.5 2

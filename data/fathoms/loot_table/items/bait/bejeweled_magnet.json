@@ -1,0 +1,81 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:poisonous_potato"
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:set_components",
+          "components": {
+            "minecraft:item_name": {
+              "translate": "item.fathoms.bejeweled_magnet"
+            },
+            "minecraft:lore": [
+              [
+                {
+                  "text": "0 ",
+                  "color": "white",
+                  "font": "fathoms:icon",
+                  "italic": false
+                },
+                {
+                  "translate": "ui.fathoms.title",
+                  "color": "white",
+                  "font": "fathoms:tooltip",
+                  "italic": false
+                }
+              ],
+			  "",
+              {
+                "translate": "item.modifiers.hand",
+                "color": "gray",
+                "italic": false
+              },
+              {
+                "translate": "attribute.modifier.equals.1",
+                "italic": false,
+                "color": "#42a2b6",
+                "with": [
+                  " 10",
+                  {
+                    "translate": "attribute.fathoms.bait_consumption_chance"
+                  }
+                ]
+              },
+              {
+                "translate": "attribute.fathoms.allows_minerals",
+                "color": "#42a2b6",
+                "italic": false
+              }
+            ],
+            "minecraft:custom_data": {
+              "fathoms": {
+                "id": "bejeweled_magnet",
+				"bait": {
+				  "sound": "fathoms:item.fishing_rod.cast.magnet",
+				  "consumption_chance": 0.1
+				}
+              },
+              "smithed": {
+                "ignore": {
+                  "functionality": true,
+                  "crafting": true
+                }
+              }
+            },
+            "minecraft:item_model": "fathoms:bait/bejeweled_magnet",
+            "minecraft:tooltip_style": "fathoms:fathoms",
+            "minecraft:rarity": "uncommon",
+            "!minecraft:consumable": {}
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+execute store result score #fathoms.temp fathoms.dummy run data get entity @s ConversionTime
+execute if score #fathoms.temp fathoms.dummy matches 0..300 run function fathoms:entity/villager/historian/zombie/cure/start

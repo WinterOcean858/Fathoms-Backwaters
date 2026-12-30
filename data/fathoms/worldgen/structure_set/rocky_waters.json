@@ -1,0 +1,23 @@
+{
+  "structures": [
+    {
+      "structure": "fathoms:rocky_waters/small",
+      "weight": 2
+    },
+    {
+      "structure": "fathoms:rocky_waters/medium",
+      "weight": 4
+    },
+    {
+      "structure": "fathoms:rocky_waters/large",
+      "weight": 2
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 45,
+    "separation": 10,
+    "spread_type": "triangular",
+    "salt": 745673657
+  }
+}

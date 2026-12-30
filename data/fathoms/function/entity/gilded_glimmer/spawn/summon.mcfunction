@@ -1,0 +1,1 @@
+execute summon minecraft:marker run function fathoms:entity/gilded_glimmer/spawn/as_marker

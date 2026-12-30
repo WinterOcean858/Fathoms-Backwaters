@@ -1,0 +1,34 @@
+{
+  "criteria": {
+    "swordfish": {
+      "trigger": "minecraft:fishing_rod_hooked",
+      "conditions": {
+        "item": {
+          "items": "minecraft:stone_sword",
+          "predicates": {
+            "minecraft:custom_data": {
+              "tcc": {
+                "id": "swordfish"
+              }
+            }
+          }
+        }
+      }
+    },
+    "bronzejaw_swordfish": {
+      "trigger": "minecraft:fishing_rod_hooked",
+      "conditions": {
+        "item": {
+          "items": "minecraft:stone_sword",
+          "predicates": {
+            "minecraft:custom_data": {
+              "fathoms": {
+                "id": "bronzejaw_swordfish"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+[
+  {
+    "condition": "minecraft:random_chance",
+    "chance": 0.001
+  },
+  {
+    "condition": "minecraft:entity_properties",
+    "entity": "this",
+    "predicate": {
+      "predicates": {
+        "minecraft:custom_data": {
+          "fathoms": {
+            "gilded_available": true
+          }
+        }
+      }
+    }
+  }
+]

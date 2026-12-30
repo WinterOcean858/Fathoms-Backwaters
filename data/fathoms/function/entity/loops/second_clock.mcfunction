@@ -1,0 +1,2 @@
+execute if entity @s[tag=fathoms.entity.gilded_glimmer] run return run function fathoms:entity/gilded_glimmer/second_clock
+execute if entity @s[tag=fathoms.entity.wishing_well] run return run function fathoms:entity/technical/structure/wishing_well/second_clock

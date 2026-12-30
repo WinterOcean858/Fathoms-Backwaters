@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:jigsaw",
+  "biomes": "#fathoms:has_structure/wishing_well",
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_thin",
+  "spawn_overrides": {},
+  "start_pool": "fathoms:wishing_well/upper",
+  "size": 1,
+  "start_height": {
+    "absolute": 1
+  },
+  "project_start_to_heightmap": "WORLD_SURFACE",
+  "max_distance_from_center": 32,
+  "use_expansion_hack": false,
+  "liquid_settings": "apply_waterlogging"
+}

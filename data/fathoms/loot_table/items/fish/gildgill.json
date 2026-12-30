@@ -1,0 +1,96 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:tropical_fish"
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:set_components",
+          "components": {
+            "minecraft:item_name": {
+              "translate": "item.fathoms.gildgill"
+            },
+            "minecraft:lore": [
+              [
+                {
+                  "text": "0 ",
+                  "color": "white",
+                  "font": "fathoms:icon",
+                  "italic": false
+                },
+                {
+                  "translate": "ui.fathoms.title",
+                  "color": "white",
+                  "font": "fathoms:tooltip",
+                  "italic": false
+                }
+              ],
+              {
+                "translate": "item.fathoms.gildgill.description",
+                "color": "dark_gray",
+                "italic": true
+              },
+              "",
+              [
+                {
+                  "translate": "item.fathoms.fish.essence.felicity.symbol",
+                  "color": "white",
+                  "font": "fathoms:essence",
+                  "italic": false
+                },
+                {
+                  "translate": "item.fathoms.fish.essence.felicity.name",
+                  "color": "gray",
+                  "font": "minecraft:default",
+                  "italic": false
+                }
+              ],
+              [
+                {
+                  "translate": "item.fathoms.fish.essence.mass.symbol",
+                  "color": "white",
+                  "font": "fathoms:essence",
+                  "italic": false
+                },
+                {
+                  "translate": "item.fathoms.fish.essence.mass.name",
+                  "color": "gray",
+                  "font": "minecraft:default",
+                  "italic": false
+                }
+              ]
+            ],
+            "minecraft:custom_data": {
+              "fathoms": {
+                "id": "gildgill",
+                "reel_effect": "gildgill",
+                "fish": {
+                  "chopping_block_loot_table": "fathoms:gameplay/chopping_block/gildgill",
+                  "chopping_block_function": "fathoms:block/chopping_block/interaction/cut_fish/special/gildgill",
+                  "essences": [
+                    "felicity",
+                    "mass"
+                  ],
+                  "xp": 30
+                }
+              }
+            },
+            "minecraft:item_model": "fathoms:fish/gildgill",
+            "minecraft:tooltip_style": "fathoms:fathoms",
+            "minecraft:rarity": "rare"
+          }
+        },
+        {
+          "function": "minecraft:reference",
+          "name": "fathoms:fish/root"
+        }
+      ]
+    }
+  ]
+}

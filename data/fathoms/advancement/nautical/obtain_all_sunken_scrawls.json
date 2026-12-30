@@ -1,0 +1,144 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:poisonous_potato",
+      "components": {
+        "minecraft:item_model": "fathoms:sunken_scrawl"
+      }
+    },
+    "title": {
+      "translate": "advancements.fathoms.nautical.obtain_all_sunken_scrawls.title"
+    },
+    "description": [
+      {
+        "translate": "advancements.fathoms.nautical.obtain_all_sunken_scrawls.description"
+      },
+      "\n\n",
+      [
+        {
+          "text": "0 ",
+          "color": "white",
+          "font": "fathoms:icon"
+        },
+        {
+          "translate": "ui.fathoms.title",
+          "color": "white",
+          "font": "fathoms:tooltip"
+        }
+      ]
+    ],
+    "frame": "goal",
+    "hidden": false
+  },
+  "parent": "fathoms:nautical/open_message_in_a_bottle",
+  "criteria": {
+    "rite_of_fortune": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:warped_fungus_on_a_stick",
+            "predicates": {
+              "minecraft:custom_data": {
+                "fathoms": {
+                  "id": "sunken_scrawl",
+                  "ritual": "rite_of_fortune"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "charm_of_butchery": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:warped_fungus_on_a_stick",
+            "predicates": {
+              "minecraft:custom_data": {
+                "fathoms": {
+                  "id": "sunken_scrawl",
+                  "ritual": "charm_of_butchery"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "morph_steed": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:warped_fungus_on_a_stick",
+            "predicates": {
+              "minecraft:custom_data": {
+                "fathoms": {
+                  "id": "sunken_scrawl",
+                  "ritual": "morph_steed"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "rain_dance": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:warped_fungus_on_a_stick",
+            "predicates": {
+              "minecraft:custom_data": {
+                "fathoms": {
+                  "id": "sunken_scrawl",
+                  "ritual": "rain_dance"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "divine_gift": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:warped_fungus_on_a_stick",
+            "predicates": {
+              "minecraft:custom_data": {
+                "fathoms": {
+                  "id": "sunken_scrawl",
+                  "ritual": "divine_gift"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "conjure_beasts": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:warped_fungus_on_a_stick",
+            "predicates": {
+              "minecraft:custom_data": {
+                "fathoms": {
+                  "id": "sunken_scrawl",
+                  "ritual": "conjure_beasts"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

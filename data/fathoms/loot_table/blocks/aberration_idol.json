@@ -1,0 +1,63 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "fathoms:items/aberration_idol/eroded",
+          "conditions": [
+            {
+              "condition": "minecraft:inverted",
+              "term": {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "predicates": {
+                    "minecraft:custom_data": {
+                      "fathoms": {}
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        { "type": "minecraft:loot_table", "value": "fathoms:items/aberration_idol/eroded",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "eroded" } } } } } ] },
+        
+        { "type": "minecraft:loot_table", "value": "fathoms:items/aberration_idol/crumbly",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "crumbly" } } } } } ] },
+        
+        { "type": "minecraft:loot_table", "value": "fathoms:items/aberration_idol/heavy",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "heavy" } } } } } ] },
+        
+        { "type": "minecraft:loot_table", "value": "fathoms:items/aberration_idol/odd",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "odd" } } } } } ] },
+        
+        { "type": "minecraft:loot_table", "value": "fathoms:items/aberration_idol/marred",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "marred" } } } } } ] },
+        
+        { "type": "minecraft:loot_table", "value": "fathoms:items/aberration_idol/damp",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "damp" } } } } } ] },
+        
+        { "type": "minecraft:loot_table", "value": "fathoms:items/aberration_idol/rugged",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "rugged" } } } } } ] }
+      ]
+    }
+  ]
+}

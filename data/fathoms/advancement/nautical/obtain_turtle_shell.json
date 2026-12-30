@@ -1,0 +1,43 @@
+{
+    "display": {
+      "icon": {
+        "id": "minecraft:turtle_helmet"
+      },
+      "title": {
+        "translate": "advancements.fathoms.nautical.obtain_turtle_helmet.title"
+      },
+      "description": [
+        {
+          "translate": "advancements.fathoms.nautical.obtain_turtle_helmet.description"
+        },
+        "\n\n",
+        [
+          {
+            "text": "0 ",
+            "color": "white",
+            "font": "fathoms:icon"
+          },
+          {
+            "translate": "ui.fathoms.title",
+            "color": "white",
+            "font": "fathoms:tooltip"
+          }
+        ]
+      ],
+      "frame": "goal",
+      "hidden": false
+    },
+    "parent": "fathoms:nautical/feed_baby_turtle",
+    "criteria": {
+      "turtle_helmet": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:turtle_helmet"
+            }
+          ]
+        }
+      }
+    }
+  }

@@ -1,0 +1,100 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:salmon"
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:set_components",
+          "components": {
+            "minecraft:item_name": {
+              "translate": "item.fathoms.torn_salmon"
+            },
+            "minecraft:lore": [
+              [
+                {
+                  "text": "0 ",
+                  "color": "white",
+                  "font": "fathoms:icon",
+                  "italic": false
+                },
+                {
+                  "translate": "ui.fathoms.title",
+                  "color": "white",
+                  "font": "fathoms:tooltip",
+                  "italic": false
+                }
+              ],
+              {
+                "translate": "item.fathoms.aberration.description",
+                "color": "dark_gray",
+                "italic": true,
+                "with": [
+                  {
+                    "translate": "item.fathoms.salmon.description"
+                  }
+                ]
+              },
+              "",
+              [
+                {
+                  "translate": "item.fathoms.fish.essence.aberration.symbol",
+                  "color": "white",
+                  "font": "fathoms:essence",
+                  "italic": false
+                },
+                {
+                  "translate": "item.fathoms.fish.essence.aberration.name",
+                  "color": "#e00239",
+                  "font": "minecraft:default",
+                  "italic": false
+                }
+              ],
+              [
+                {
+                  "translate": "item.fathoms.fish.essence.stamina.symbol",
+                  "color": "white",
+                  "font": "fathoms:essence",
+                  "italic": false
+                },
+                {
+                  "translate": "item.fathoms.fish.essence.stamina.name",
+                  "color": "gray",
+                  "font": "minecraft:default",
+                  "italic": false
+                }
+              ]
+            ],
+            "minecraft:custom_data": {
+              "fathoms": {
+                "id": "torn_salmon",
+                "fish": {
+				          "aberration": true,
+                  "chopping_block_loot_table": "fathoms:gameplay/chopping_block/aberration/torn_salmon",
+                  "essences": [
+                    "aberration",
+                    "stamina"
+                  ],
+                  "xp": 1
+                }
+              }
+            },
+            "minecraft:item_model": "fathoms:fish/aberration/torn_salmon",
+            "minecraft:tooltip_style": "fathoms:fathoms",
+            "minecraft:rarity": "uncommon"
+          }
+        },
+        {
+          "function": "minecraft:reference",
+          "name": "fathoms:fish/root"
+        }
+      ]
+    }
+  ]
+}

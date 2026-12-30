@@ -1,0 +1,67 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "fathoms:items/sunken_scrawl/base"
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:set_lore",
+          "entity": "this",
+          "lore": [
+            {
+              "translate": "ritual.fathoms.rite_of_fortune.name",
+              "color": "#a6d0b9",
+              "italic": false
+            }
+          ],
+          "mode": "insert",
+          "offset": 3
+        },
+        {
+          "function": "minecraft:set_components",
+          "components": {
+            "minecraft:custom_model_data": {
+              "strings": [
+                "rite_of_fortune",
+                "front"
+              ]
+            }
+          }
+        },
+        {
+          "function": "minecraft:set_custom_data",
+          "tag": {
+            "fathoms": {
+              "ritual": "rite_of_fortune",
+              "decodable": {
+                "loot_table": "fathoms:items/sunken_scrawl/ocean/rite_of_fortune",
+                "item_modifier": {
+                  "function": "minecraft:set_lore",
+                  "lore": [
+                    {
+                      "translate": "ui.thallium.quotations",
+                      "with": [
+                        {
+                          "translate": "ritual.fathoms.rite_of_fortune.clue"
+                        }
+                      ],
+                      "color": "#42a2b6",
+                      "italic": false
+                    }
+                  ],
+                  "mode": "append"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

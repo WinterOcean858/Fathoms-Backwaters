@@ -1,0 +1,2 @@
+execute store result score #fathoms.temp fathoms.dummy if items block ~ ~ ~ container.* minecraft:poisonous_potato[minecraft:custom_data~{fathoms:{calligraphy_table_item:1b}}]
+execute unless score #fathoms.temp fathoms.dummy matches 13 run function fathoms:block/calligraphy_table/refresh_slots/start

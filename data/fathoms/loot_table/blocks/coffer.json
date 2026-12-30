@@ -1,0 +1,38 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "fathoms:items/coffer/tarnished",
+          "conditions": [
+            {
+              "condition": "minecraft:inverted",
+              "term": {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "predicates": {
+                    "minecraft:custom_data": {
+                      "fathoms": {}
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        { "type": "minecraft:loot_table", "value": "fathoms:items/coffer/tarnished",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "tarnished" } } } } } ] },
+        
+        { "type": "minecraft:loot_table", "value": "fathoms:items/coffer/caliginous",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "caliginous" } } } } } ] }
+      ]
+    }
+  ]
+}

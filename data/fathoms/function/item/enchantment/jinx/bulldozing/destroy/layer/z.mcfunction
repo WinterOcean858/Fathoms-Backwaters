@@ -1,0 +1,8 @@
+execute positioned ~ ~1 ~ unless block ~ ~ ~ #thallium:do_not_destroy_by_alternative_means run function fathoms:item/enchantment/jinx/bulldozing/destroy/block with storage fathoms:temp root
+execute positioned ~ ~-1 ~ unless block ~ ~ ~ #thallium:do_not_destroy_by_alternative_means run function fathoms:item/enchantment/jinx/bulldozing/destroy/block with storage fathoms:temp root
+execute positioned ~1 ~ ~ unless block ~ ~ ~ #thallium:do_not_destroy_by_alternative_means run function fathoms:item/enchantment/jinx/bulldozing/destroy/block with storage fathoms:temp root
+execute positioned ~-1 ~ ~ unless block ~ ~ ~ #thallium:do_not_destroy_by_alternative_means run function fathoms:item/enchantment/jinx/bulldozing/destroy/block with storage fathoms:temp root
+execute positioned ~1 ~1 ~ unless block ~ ~ ~ #thallium:do_not_destroy_by_alternative_means run function fathoms:item/enchantment/jinx/bulldozing/destroy/block with storage fathoms:temp root
+execute positioned ~-1 ~-1 ~ unless block ~ ~ ~ #thallium:do_not_destroy_by_alternative_means run function fathoms:item/enchantment/jinx/bulldozing/destroy/block with storage fathoms:temp root
+execute positioned ~1 ~-1 ~ unless block ~ ~ ~ #thallium:do_not_destroy_by_alternative_means run function fathoms:item/enchantment/jinx/bulldozing/destroy/block with storage fathoms:temp root
+execute positioned ~-1 ~1 ~ unless block ~ ~ ~ #thallium:do_not_destroy_by_alternative_means run function fathoms:item/enchantment/jinx/bulldozing/destroy/block with storage fathoms:temp root

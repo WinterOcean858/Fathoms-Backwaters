@@ -1,0 +1,52 @@
+{
+  "pack": {
+    "min_format": [
+      88
+    ],
+    "max_format": [
+      88
+    ],
+    "description": [
+      {
+        "text": "\ud83c\udfa3 Fathoms \ud83c\udfa3",
+        "color": "#3ba5c6"
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "text": "By Lead",
+        "color": "#53ceda"
+      }
+    ]
+  },
+  "id": "fathoms",
+  "filter": {
+    "block": [
+      {
+        "namespace": "minecraft",
+        "path": "recipe/cooked_cod"
+      },
+      {
+        "namespace": "minecraft",
+        "path": "recipe/cooked_cod_from_campfire_cooking"
+      },
+      {
+        "namespace": "minecraft",
+        "path": "recipe/cooked_cod_from_smoking"
+      },
+      {
+        "namespace": "minecraft",
+        "path": "recipe/cooked_salmon"
+      },
+      {
+        "namespace": "minecraft",
+        "path": "recipe/cooked_salmon_from_campfire_cooking"
+      },
+      {
+        "namespace": "minecraft",
+        "path": "recipe/cooked_salmon_from_smoking"
+      }
+    ]
+  }
+}

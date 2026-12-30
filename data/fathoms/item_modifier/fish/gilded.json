@@ -1,0 +1,94 @@
+[
+  {
+    "function": "minecraft:filtered",
+    "item_filter": {
+      "components": {
+        "minecraft:rarity": "rare"
+      }
+    },
+    "modifier": {
+      "function": "minecraft:set_components",
+      "components": {
+        "minecraft:rarity": "epic"
+      }
+    }
+  },
+  {
+    "function": "minecraft:filtered",
+    "item_filter": {
+      "components": {
+        "minecraft:rarity": "uncommon"
+      }
+    },
+    "modifier": {
+      "function": "minecraft:set_components",
+      "components": {
+        "minecraft:rarity": "rare"
+      }
+    }
+  },
+  {
+    "function": "minecraft:filtered",
+    "item_filter": {
+      "components": {
+        "minecraft:rarity": "common"
+      }
+    },
+    "modifier": {
+      "function": "minecraft:set_components",
+      "components": {
+        "minecraft:rarity": "uncommon"
+      }
+    }
+  },
+  {
+    "function": "minecraft:filtered",
+    "item_filter": {
+      "items": "minecraft:stone_sword",
+      "predicates": {
+        "minecraft:custom_data": {
+          "tcc": {
+            "id": "swordfish"
+          }
+        }
+      }
+    },
+    "modifier": {
+      "function": "minecraft:set_components",
+      "components": {
+        "minecraft:item_model": "fathoms:fish/compatibility/swordfish"
+      }
+    }
+  },
+  {
+    "function": "minecraft:set_lore",
+    "lore": [
+      [
+        {
+          "text": "1 ",
+          "color": "white",
+          "italic": false,
+          "font": "fathoms:icon"
+        },
+        {
+          "translate": "item.fathoms.fish.gilded",
+          "color": "#ecb242",
+          "italic": false,
+          "font": "minecraft:default"
+        }
+      ]
+    ],
+    "mode": "insert",
+    "offset": 2
+  },
+  {
+    "function": "minecraft:set_custom_data",
+    "tag": {
+      "fathoms": {
+        "fish": {
+          "gilded": true
+        }
+      }
+    }
+  }
+]

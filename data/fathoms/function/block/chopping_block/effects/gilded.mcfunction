@@ -1,0 +1,2 @@
+particle minecraft:firework ~ ~-0.1 ~ 0.35 0.1 0.35 0 1 force
+execute unless block ~ ~-1 ~ #minecraft:wool unless block ~ ~-2 ~ #minecraft:wool unless block ~ ~-3 ~ #minecraft:wool run playsound fathoms:item.fish.gilded.ambient block @a[distance=..4] ~ ~ ~ 0.25

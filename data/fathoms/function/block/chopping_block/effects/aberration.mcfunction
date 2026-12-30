@@ -1,0 +1,2 @@
+execute unless entity @s[tag=fathoms.block.chopping_block.has_gilded_fish] run particle minecraft:mycelium ~ ~-0.1 ~ 0.25 0.1 0.25 0 1
+execute unless block ~ ~-1 ~ #minecraft:wool unless block ~ ~-2 ~ #minecraft:wool unless block ~ ~-3 ~ #minecraft:wool run playsound fathoms:item.fish.aberration.ambient block @a[distance=..4] ~ ~ ~ 0.25

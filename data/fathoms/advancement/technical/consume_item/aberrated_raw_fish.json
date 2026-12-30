@@ -1,0 +1,45 @@
+{
+  "criteria": {
+    "aberrated_raw_fish": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:salmon",
+          "predicates": {
+            "minecraft:custom_data": {
+              "fathoms": {
+                "id": "aberrated_raw_fish"
+              }
+            }
+          }
+        }
+      }
+    },
+    "aberration": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:salmon",
+          "predicates": {
+            "minecraft:custom_data": {
+              "fathoms": {
+                "fish": {
+                  "aberration": true
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "aberrated_raw_fish",
+      "aberration"
+    ]
+  ],
+  "rewards": {
+    "function": "fathoms:item/aberrated_fish/raw"
+  }
+}

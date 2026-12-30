@@ -1,0 +1,2 @@
+execute if predicate fathoms:entity_properties/effects/regeneration run return run function fathoms:entity/villager/fisherman/level_up/start
+execute unless data entity @s[nbt={Xp:0}] Brain.memories."minecraft:job_site".value run return run function fathoms:entity/villager/fisherman/reset

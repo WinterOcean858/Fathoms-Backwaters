@@ -1,0 +1,38 @@
+[
+  {
+    "function": "minecraft:set_item",
+    "item": "minecraft:poisonous_potato"
+  },
+  {
+    "function": "minecraft:set_custom_data",
+    "tag": {
+      "fathoms": {
+        "calligraphy_table_item": true
+      }
+    }
+  },
+  {
+    "function": "minecraft:set_components",
+    "components": {
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:bundle_contents"
+        ]
+      },
+      "minecraft:bundle_contents": [
+        {
+          "id": "minecraft:diamond_hoe"
+        }
+      ]
+    }
+  },
+  {
+    "function": "minecraft:set_custom_model_data",
+    "flags": {
+      "values": [
+        true
+      ],
+      "mode": "replace_all"
+    }
+  }
+]

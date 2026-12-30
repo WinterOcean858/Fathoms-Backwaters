@@ -1,0 +1,60 @@
+{
+    "display": {
+      "icon": {
+        "id": "minecraft:poisonous_potato",
+      "components": {
+        "minecraft:item_model": "fathoms:fish/cod"
+      }
+      },
+      "title": {
+        "translate": "advancements.fathoms.nautical.feed_dolphin.title"
+      },
+      "description": [
+        {
+          "translate": "advancements.fathoms.nautical.feed_dolphin.description"
+        },
+        "\n\n",
+        [
+          {
+            "text": "0 ",
+            "color": "white",
+            "font": "fathoms:icon"
+          },
+          {
+            "translate": "ui.fathoms.title",
+            "color": "white",
+            "font": "fathoms:tooltip"
+          }
+        ]
+      ],
+      "frame": "task",
+      "hidden": false
+    },
+    "parent": "fathoms:nautical/root",
+    "criteria": {
+    "feed": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "minecraft:dolphin",
+              "flags": {
+                "is_baby": false
+              }
+            }
+          }
+        ],
+        "item": {
+          "items": [
+            "minecraft:cod",
+            "minecraft:salmon",
+            "minecraft:tropical_fish"
+          ]
+        }
+      },
+      "trigger": "minecraft:player_interacted_with_entity"
+    }
+  }
+}

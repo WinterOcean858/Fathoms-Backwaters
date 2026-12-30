@@ -1,0 +1,79 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:cod"
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:set_components",
+          "components": {
+            "minecraft:item_name": {
+              "translate": "item.fathoms.cod"
+            },
+            "minecraft:lore": [
+              [
+                {
+                  "text": "0 ",
+                  "color": "white",
+                  "font": "fathoms:icon",
+                  "italic": false
+                },
+                {
+                  "translate": "ui.fathoms.title",
+                  "color": "white",
+                  "font": "fathoms:tooltip",
+                  "italic": false
+                }
+              ],
+              {
+                "translate": "item.fathoms.cod.description",
+                "color": "dark_gray",
+                "italic": true
+              },
+              "",
+              [
+                {
+                  "translate": "item.fathoms.fish.essence.mass.symbol",
+                  "color": "white",
+                  "font": "fathoms:essence",
+                  "italic": false
+                },
+                {
+                  "translate": "item.fathoms.fish.essence.mass.name",
+                  "color": "gray",
+                  "font": "minecraft:default",
+                  "italic": false
+                }
+              ]
+            ],
+            "minecraft:custom_data": {
+              "fathoms": {
+                "id": "cod",
+                "fish": {
+                  "chopping_block_loot_table": "fathoms:gameplay/chopping_block/cod",
+                  "essences": [
+                    "mass"
+                  ],
+                  "xp": 1
+                }
+              }
+            },
+            "minecraft:item_model": "fathoms:fish/cod",
+            "minecraft:tooltip_style": "fathoms:fathoms",
+            "minecraft:rarity": "common"
+          }
+        },
+        {
+          "function": "minecraft:reference",
+          "name": "fathoms:fish/root"
+        }
+      ]
+    }
+  ]
+}

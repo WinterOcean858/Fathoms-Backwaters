@@ -1,0 +1,49 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 600,
+  "experience": 0.35,
+  "ingredient": [
+    "minecraft:cod",
+    "minecraft:tropical_fish",
+    "minecraft:pufferfish"
+  ],
+  "result": {
+    "id": "minecraft:cooked_cod",
+    "components": {
+      "minecraft:item_name": {
+        "translate": "item.fathoms.cooked_fish"
+      },
+      "minecraft:lore": [
+        [
+          {
+            "text": "0 ",
+            "color": "white",
+            "font": "fathoms:icon",
+            "italic": false
+          },
+          {
+            "translate": "ui.fathoms.title",
+            "color": "white",
+            "font": "fathoms:tooltip",
+            "italic": false
+          }
+        ]
+      ],
+      "minecraft:custom_data": {
+        "fathoms": {
+          "id": "cooked_fish"
+        }
+      },
+      "minecraft:item_model": "fathoms:cooked_fish",
+      "minecraft:tooltip_style": "fathoms:fathoms",
+      "minecraft:rarity": "common",
+      "minecraft:consumable": {
+        "sound": {
+          "sound_id": "fathoms:entity.generic.eat.crispy",
+          "range": 1
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2 @@
+execute if entity @s[tag=fathoms.entity.kelpie] run return run function fathoms:entity/kelpie/ten_second_clock
+execute if entity @s[tag=fathoms.entity.zombified_historian] run return run function fathoms:entity/villager/historian/zombie/ten_second_clock

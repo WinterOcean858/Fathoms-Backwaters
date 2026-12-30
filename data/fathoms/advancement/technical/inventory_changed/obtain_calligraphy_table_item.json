@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "calligraphy_table_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "minecraft:custom_data": {
+                "fathoms": {
+                  "calligraphy_table_item": true
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "fathoms:block/calligraphy_table/active/clear_item"
+  }
+}

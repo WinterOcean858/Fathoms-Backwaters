@@ -1,0 +1,90 @@
+{
+  "description": {
+    "translate": "enchantment.fathoms.jinx.chilling",
+    "color": "#fc2d86"
+  },
+  "exclusive_set": "#fathoms:jinx",
+  "supported_items": "#minecraft:enchantable/trident",
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 1,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 1,
+  "slots": [
+    "mainhand"
+  ],
+  "effects": {
+    "minecraft:location_changed": [
+      {
+        "effect": {
+          "type": "minecraft:all_of",
+          "effects": [
+            {
+              "type": "minecraft:attribute",
+              "attribute": "minecraft:entity_interaction_range",
+              "id": "fathoms:jinx.chilling",
+              "amount": -100,
+              "operation": "add_multiplied_base"
+            }
+          ]
+        }
+      }
+    ],
+    "minecraft:hit_block": [
+      {
+        "requirements": {
+          "condition": "minecraft:inverted",
+          "term": {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "predicates": {
+                "minecraft:custom_data": {
+                  "fathoms": {
+                    "chilling_used": true
+                  }
+                }
+              }
+            }
+          }
+        },
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "fathoms:item/enchantment/jinx/chilling/start"
+        }
+      }
+    ],
+    "minecraft:post_attack": [
+      {
+        "requirements": {
+          "condition": "minecraft:inverted",
+          "term": {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "predicates": {
+                "minecraft:custom_data": {
+                  "fathoms": {
+                    "chilling_used": true
+                  }
+                }
+              }
+            }
+          }
+        },
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "fathoms:item/enchantment/jinx/chilling/start"
+        },
+        "enchanted": "attacker",
+        "affected": "damaging_entity"
+      }
+    ]
+  }
+}

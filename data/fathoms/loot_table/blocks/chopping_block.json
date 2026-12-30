@@ -1,0 +1,123 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "fathoms:items/chopping_block/oak",
+          "conditions": [
+            {
+              "condition": "minecraft:inverted",
+              "term": {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "predicates": {
+                    "minecraft:custom_data": {
+                      "fathoms": {}
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        { "type": "minecraft:loot_table", "value": "fathoms:items/chopping_block/oak",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "oak" } } } } } ] },
+        
+        { "type": "minecraft:loot_table", "value": "fathoms:items/chopping_block/spruce",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "spruce" } } } } } ] },
+        
+        { "type": "minecraft:loot_table", "value": "fathoms:items/chopping_block/birch",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "birch" } } } } } ] },
+        
+        { "type": "minecraft:loot_table", "value": "fathoms:items/chopping_block/jungle",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "jungle" } } } } } ] },
+        
+        { "type": "minecraft:loot_table", "value": "fathoms:items/chopping_block/dark_oak",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "dark_oak" } } } } } ] },
+        
+        { "type": "minecraft:loot_table", "value": "fathoms:items/chopping_block/acacia",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "acacia" } } } } } ] },
+        
+        { "type": "minecraft:loot_table", "value": "fathoms:items/chopping_block/mangrove",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "mangrove" } } } } } ] },
+        
+        { "type": "minecraft:loot_table", "value": "fathoms:items/chopping_block/cherry",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "cherry" } } } } } ] },
+        
+        { "type": "minecraft:loot_table", "value": "fathoms:items/chopping_block/bamboo",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "bamboo" } } } } } ] },
+        
+        { "type": "minecraft:loot_table", "value": "fathoms:items/chopping_block/pale_oak",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "pale_oak" } } } } } ] },
+        
+        { "type": "minecraft:loot_table", "value": "fathoms:items/chopping_block/crimson",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "crimson" } } } } } ] },
+        
+        { "type": "minecraft:loot_table", "value": "fathoms:items/chopping_block/warped",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "warped" } } } } } ] },
+        
+        { "type": "minecraft:loot_table", "value": "fathoms:items/chopping_block/stone",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "stone" } } } } } ] },
+        
+        { "type": "minecraft:loot_table", "value": "fathoms:items/chopping_block/granite",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "granite" } } } } } ] },
+        
+        { "type": "minecraft:loot_table", "value": "fathoms:items/chopping_block/andesite",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "andesite" } } } } } ] },
+        
+        { "type": "minecraft:loot_table", "value": "fathoms:items/chopping_block/diorite",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "diorite" } } } } } ] },
+        
+        { "type": "minecraft:loot_table", "value": "fathoms:items/chopping_block/packed_mud",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "packed_mud" } } } } } ] },
+        
+        { "type": "minecraft:loot_table", "value": "fathoms:items/chopping_block/sandstone",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "sandstone" } } } } } ] },
+        
+        { "type": "minecraft:loot_table", "value": "fathoms:items/chopping_block/deepslate",
+          "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "predicates": 
+        { "minecraft:custom_data": { "fathoms": { "variant": "deepslate" } } } } } ] }
+      ]
+    }
+  ]
+}

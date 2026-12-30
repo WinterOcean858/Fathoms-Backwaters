@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "fathoms:biome_marker/mushroom_fields",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 10,
+    "separation": 5,
+    "salt": 123567134
+  }
+}

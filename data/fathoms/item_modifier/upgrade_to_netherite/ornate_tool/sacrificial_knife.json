@@ -1,0 +1,115 @@
+[
+  {
+    "function": "minecraft:set_item",
+    "item": "minecraft:netherite_sword"
+  },
+  {
+    "function": "minecraft:set_components",
+    "components": {
+      "minecraft:item_name": {
+        "translate": "item.fathoms.netherite_ornate_sacrificial_knife"
+      },
+      "minecraft:lore": [
+        [
+          {
+            "text": "0 ",
+            "color": "white",
+            "font": "fathoms:icon",
+            "italic": false
+          },
+          {
+            "translate": "ui.fathoms.title",
+            "color": "white",
+            "font": "fathoms:tooltip",
+            "italic": false
+          }
+        ],
+        "",
+        {
+          "translate": "item.modifiers.fathoms.cutting_fish",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "attribute.fathoms.conveys_essence",
+          "color": "#42a2b6",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "fathoms": {
+          "id": "netherite_ornate_sacrificial_knife"
+        },
+        "valiance": {
+          "weapon": {
+            "category": "orante_sacrificial_knife",
+            "attack_function": "empty",
+            "attack_sound": "valiance:item.sacrificial_knife.hit",
+            "equip_sound": "valiance:item.sacrificial_knife.equip"
+          }
+        },
+        "smithed": {
+          "ignore": {
+            "functionality": 1,
+            "crafting": 1
+          }
+        }
+      },
+      "minecraft:item_model": "fathoms:ornate_tool/sacrificial_knife",
+      "minecraft:custom_model_data": {
+        "strings": [
+          "netherite"
+        ]
+      },
+      "minecraft:tooltip_style": "fathoms:fathoms",
+      "minecraft:rarity": "rare",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "fathoms:item.netherite_ornate_sacrificial_knife.attack_damage",
+          "amount": 7,
+          "operation": "add_value",
+          "slot": "mainhand",
+          "display": {
+            "type": "override",
+            "value": {
+              "translate": "attribute.modifier.equals.0",
+              "italic": false,
+              "color": "dark_green",
+              "with": [
+                " 8",
+                {
+                  "translate": "attribute.name.attack_damage"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "fathoms:item.netherite_ornate_sacrificial_knife.attack_speed",
+          "amount": -2.4,
+          "operation": "add_value",
+          "slot": "mainhand",
+          "display": {
+            "type": "override",
+            "value": {
+              "translate": "attribute.modifier.equals.0",
+              "italic": false,
+              "color": "dark_green",
+              "with": [
+                " 1.6",
+                {
+                  "translate": "attribute.name.attack_speed"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "minecraft:repairable": {
+        "items": "minecraft:netherite_ingot"
+      }
+    }
+  }
+]

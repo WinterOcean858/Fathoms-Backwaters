@@ -1,0 +1,84 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    [
+      "minecraft:cod",
+      "minecraft:cooked_cod",
+      "minecraft:salmon",
+      "minecraft:cooked_salmon",
+      "minecraft:pufferfish",
+      "minecraft:tropical_fish"
+    ],
+    [
+      "minecraft:rotten_flesh",
+      "minecraft:spider_eye"
+    ],
+    "minecraft:sugar"
+  ],
+  "result": {
+    "id": "minecraft:poisonous_potato",
+    "count": 2,
+    "components": {
+      "minecraft:item_name": {
+        "translate": "item.fathoms.chum"
+      },
+      "minecraft:lore": [
+        [
+          {
+            "text": "0 ",
+            "color": "white",
+            "font": "fathoms:icon",
+            "italic": false
+          },
+          {
+            "translate": "ui.fathoms.title",
+            "color": "white",
+            "font": "fathoms:tooltip",
+            "italic": false
+          }
+        ],
+        "",
+        {
+          "translate": "item.modifiers.hand",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "attribute.modifier.equals.1",
+          "italic": false,
+          "color": "#42a2b6",
+          "with": [
+            " 25",
+            {
+              "translate": "attribute.fathoms.bait_consumption_chance"
+            }
+          ]
+        },
+        {
+          "translate": "attribute.fathoms.no_junk",
+          "color": "#42a2b6",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "fathoms": {
+          "id": "chum",
+          "bait": {
+            "sound": "fathoms:item.fishing_rod.cast.bait",
+            "consumption_chance": 0.25
+          }
+        },
+        "smithed": {
+          "ignore": {
+            "functionality": 1,
+            "crafting": 1
+          }
+        }
+      },
+      "minecraft:item_model": "fathoms:bait/chum",
+      "minecraft:tooltip_style": "fathoms:fathoms",
+      "minecraft:rarity": "common",
+      "!minecraft:consumable": {}
+    }
+  }
+}

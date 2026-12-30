@@ -1,0 +1,39 @@
+{
+  "parent": "fathoms:recipes/root",
+  "criteria": {
+    "has_gastronomicon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:warped_fungus_on_a_stick",
+            "predicates": {
+              "minecraft:custom_data": {
+                "fathoms": {
+                  "id": "gastronomicon"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "fathoms:gastronomicon"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_gastronomicon"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "fathoms:gastronomicon"
+    ]
+  }
+}

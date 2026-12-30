@@ -1,0 +1,323 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "fathoms:items/fish/cod",
+          "weight": 20,
+          "quality": 0,
+          "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/cod" } } ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "fathoms:items/fish/salmon",
+          "weight": 20,
+          "quality": 0,
+          "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/salmon" } } ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "fathoms:items/fish/clownfish",
+          "weight": 5,
+          "quality": 0,
+          "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/clownfish" } } ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "fathoms:items/fish/pufferfish",
+          "weight": 10,
+          "quality": 1,
+          "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/pufferfish" } } ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "fathoms:items/fish/shrimp",
+          "weight": 10,
+          "quality": -1,
+          "functions": [ { "function": "minecraft:set_count", "count": { "min": 2, "max": 4 }, "add": true } ],
+          "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/shrimp" } } ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "fathoms:items/fish/minnow",
+          "weight": 10,
+          "quality": -1,
+          "functions": [ { "function": "minecraft:set_count", "count": { "min": 2, "max": 4 }, "add": true  } ],
+          "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/minnow" } },
+                          { "condition": "minecraft:reference", "name": "fathoms:time_check/fish/night" } ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "fathoms:items/fish/angelfish",
+          "weight": 5,
+          "quality": 1,
+          "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/angelfish" } } ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "fathoms:items/fish/wreckfish",
+          "weight": 20,
+          "quality": 1,
+          "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/wreckfish" } },
+                          { "condition": "minecraft:reference", "name": "fathoms:location_check/structures/ocean_ruin_or_shipwreck_below" } ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "fathoms:items/fish/koi",
+          "weight": 30,
+          "quality": 1,
+          "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/koi" } } ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "fathoms:items/fish/amberjack",
+          "weight": 15,
+          "quality": 1,
+          "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/amberjack" } } ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "fathoms:items/fish/lobster",
+          "weight": 15,
+          "quality": 1,
+          "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/lobster" } } ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "fathoms:items/fish/blue_lobster",
+          "weight": 15,
+          "quality": 1,
+          "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/lobster" } },
+                          { "condition": "minecraft:random_chance", "chance": 0.0025 } ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "fathoms:items/fish/caesarmaw",
+          "weight": 5,
+          "quality": 1,
+          "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/caesarmaw" } },
+                          { "condition": "minecraft:reference", "name": "fathoms:location_check/structures/wishing_well" } ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "fathoms:items/fish/pupfish",
+          "weight": 5,
+          "quality": 1,
+          "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/pupfish" } } ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "fathoms:items/fish/coelacanth",
+          "weight": 5,
+          "quality": 1,
+          "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/coelacanth" } },
+                          { "condition": "minecraft:any_of", "terms": [ 
+                          { "condition": "minecraft:location_check", "predicate": { "biomes": "fathoms:ancient_reservoir" } }, 
+                          { "condition": "minecraft:reference", "name": "thallium:weather_check/raining" } ] } ]
+        },
+        {
+          "type": "minecraft:group",
+          "children": [
+            {
+              "type": "minecraft:loot_table",
+              "value": "fathoms:items/fish/carp",
+              "weight": 30,
+              "quality": -1,
+              "conditions": [ { "condition": "minecraft:any_of", "terms": [
+                              { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/carp" } }, 
+                              { "condition": "minecraft:inverted", "term": 
+                              { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish" } } } ] } ]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "value": "fathoms:items/fish/catfish",
+              "weight": 20,
+              "quality": 0,
+              "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/catfish" } } ]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "value": "fathoms:items/fish/tuna",
+              "weight": 30,
+              "quality": 0,
+              "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/tuna" } } ]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "value": "fathoms:items/fish/perch",
+              "weight": 20,
+              "quality": 0,
+              "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/perch" } } ]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "value": "fathoms:items/fish/bream",
+              "weight": 30,
+              "quality": 1,
+              "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/bream" } },
+                              { "condition": "minecraft:reference", "name": "fathoms:time_check/fish/night" } ]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "value": "fathoms:items/fish/gar",
+              "weight": 10,
+              "quality": 0,
+              "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/gar" } } ]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "value": "fathoms:items/fish/char",
+              "weight": 20,
+              "quality": 0,
+              "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/char" } } ]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "value": "fathoms:items/fish/halibut",
+              "weight": 20,
+              "quality": 1,
+              "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/halibut" } } ]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "value": "fathoms:items/fish/grouper",
+              "weight": 30,
+              "quality": 0,
+              "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/grouper" } }  ]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "value": "fathoms:items/fish/anglerfish",
+              "weight": 10,
+              "quality": 2,
+              "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/anglerfish" } },
+                              { "condition": "minecraft:any_of", "terms": [ 
+                              { "condition": "minecraft:random_chance", "chance": 0.25 }, 
+                              { "condition": "minecraft:reference", "name": "fathoms:time_check/fish/night" } ] } ]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "value": "fathoms:items/fish/corrupt_carp",
+              "weight": 40,
+              "quality": 0,
+              "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/corrupt_carp" } }  ]
+            }
+          ],
+          "conditions": [
+            {
+              "condition": "minecraft:reference",
+              "name": "fathoms:time_check/fish/solstice"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:group",
+          "children": [
+            {
+              "type": "minecraft:loot_table",
+              "value": "fathoms:items/fish/bass",
+              "weight": 30,
+              "quality": -1,
+              "conditions": [ { "condition": "minecraft:any_of", "terms": [
+                              { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/bass" } }, 
+                              { "condition": "minecraft:inverted", "term": 
+                              { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish" } } } ] } ]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "value": "fathoms:items/fish/trout",
+              "weight": 20,
+              "quality": 0,
+              "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/trout" } } ]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "value": "fathoms:items/fish/red_snapper",
+              "weight": 30,
+              "quality": 0,
+              "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/red_snapper" } } ]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "value": "fathoms:items/fish/pike",
+              "weight": 20,
+              "quality": 0,
+              "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/pike" } } ]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "value": "fathoms:items/fish/walleye",
+              "weight": 30,
+              "quality": 1,
+              "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/walleye" } },
+                              { "condition": "minecraft:reference", "name": "fathoms:time_check/fish/night" } ]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "value": "fathoms:items/fish/arapaima",
+              "weight": 10,
+              "quality": 0,
+              "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/arapaima" } } ]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "value": "fathoms:items/fish/flounder",
+              "weight": 20,
+              "quality": 0,
+              "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/flounder" } } ]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "value": "fathoms:items/fish/tilapia",
+              "weight": 20,
+              "quality": 1,
+              "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/tilapia" } } ]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "value": "fathoms:items/fish/haddock",
+              "weight": 30,
+              "quality": 0,
+              "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/haddock" } }  ]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "value": "fathoms:items/fish/eel",
+              "weight": 10,
+              "quality": 2,
+              "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/eel" } },
+                              { "condition": "minecraft:any_of", "terms": [ 
+                              { "condition": "minecraft:random_chance", "chance": 0.25 }, 
+                              { "condition": "minecraft:reference", "name": "fathoms:time_check/fish/night" } ] } ]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "value": "fathoms:items/fish/blind_bass",
+              "weight": 40,
+              "quality": 0,
+              "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/blind_bass" } }  ]
+            }
+          ],
+          "conditions": [
+            {
+              "condition": "minecraft:reference",
+              "name": "fathoms:time_check/fish/eclipse"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "fathoms:items/fish/compatibility/swordfish",
+          "weight": 2,
+          "quality": 1,
+          "conditions": [ { "condition": "minecraft:location_check", "predicate": { "biomes": "#fathoms:fishing/has_fish/swordfish" } },
+                          { "condition": "minecraft:value_check", "value": { "type": "minecraft:score", "target": { "type": "minecraft:fixed", "name": "#server_version" }, "score": "tcc.dummy" }, "range": { "min": 1 } } ]
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "fathoms:gameplay/fishing/fish"
+}

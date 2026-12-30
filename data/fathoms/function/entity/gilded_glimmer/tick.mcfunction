@@ -1,0 +1,1 @@
+execute if predicate thallium:random_chance/10 run particle minecraft:firework ~ ~ ~ 2 0 2 0 1 force

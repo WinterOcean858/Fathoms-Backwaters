@@ -1,0 +1,43 @@
+[
+  {
+    "function": "minecraft:filtered",
+    "item_filter": {
+      "predicates": {
+        "minecraft:custom_data": {
+          "fathoms": {
+            "calligraphy_table_item": true
+          }
+        }
+      }
+    },
+    "modifier": [
+      {
+        "function": "minecraft:set_custom_model_data",
+        "flags": {
+          "values": [
+            true
+          ],
+          "mode": "append"
+        }
+      },
+      {
+        "function": "minecraft:set_components",
+        "components": {
+          "minecraft:tooltip_display": {
+            "hide_tooltip": true
+          }
+        }
+      },
+      {
+        "function": "minecraft:set_custom_data",
+        "tag": {
+          "fathoms": {
+            "card": {
+              "matched": true
+            }
+          }
+        }
+      }
+    ]
+  }
+]

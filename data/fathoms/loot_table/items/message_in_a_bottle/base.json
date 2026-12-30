@@ -1,0 +1,75 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:warped_fungus_on_a_stick"
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:set_components",
+          "components": {
+            "minecraft:item_name": {
+              "translate": "item.fathoms.message_in_a_bottle"
+            },
+            "minecraft:lore": [
+              [
+                {
+                  "text": "0 ",
+                  "color": "white",
+                  "font": "fathoms:icon",
+                  "italic": false
+                },
+                {
+                  "translate": "ui.fathoms.title",
+                  "color": "white",
+                  "font": "fathoms:tooltip",
+                  "italic": false
+                }
+              ],
+              {
+                "translate": "item.fathoms.message_in_a_bottle.description",
+                "with": [
+                  {
+                    "translate": "item.fathoms.message_in_a_bottle.illegal",
+                    "color": "#e00239",
+                    "italic": false
+                  }
+                ],
+                "color": "gray",
+                "italic": false
+              }
+            ],
+            "minecraft:custom_data": {
+              "fathoms": {
+                "id": "message_in_a_bottle"
+              },
+              "thallium": {
+                "grab_bag": {
+                  "loot_table": "fathoms:gameplay/messages_in_bottles/illegal",
+                  "open_sound": "fathoms:item.message_in_a_bottle",
+                  "function": "fathoms:item/message_in_a_bottle/open"
+                }
+              },
+              "smithed": {
+                "ignore": {
+                  "functionality": true,
+                  "crafting": true
+                }
+              }
+            },
+            "minecraft:item_model": "fathoms:message_in_a_bottle",
+            "minecraft:tooltip_style": "fathoms:fathoms",
+            "minecraft:rarity": "uncommon",
+            "minecraft:max_stack_size": 16,
+            "!minecraft:max_damage": {}
+          }
+        }
+      ]
+    }
+  ]
+}

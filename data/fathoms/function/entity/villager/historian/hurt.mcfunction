@@ -1,0 +1,2 @@
+item modify entity @s armor.head {"function":"minecraft:set_custom_model_data","flags":{"mode":"replace_all","values":[true]}}
+item modify entity @s weapon.mainhand {"function":"minecraft:set_custom_model_data","flags":{"mode":"replace_all","values":[true]}}

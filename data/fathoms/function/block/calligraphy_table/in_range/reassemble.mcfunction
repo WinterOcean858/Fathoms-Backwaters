@@ -1,0 +1,3 @@
+setblock ~ ~ ~ minecraft:barrel[facing=up]{components:{"minecraft:custom_data":{fathoms:{id:"calligraphy_table"}}},CustomName:[{"text":"bac","font":"fathoms:calligraphy_table","color":"white"},{"translate":"item.fathoms.calligraphy_table","font":"minecraft:default","color":"#3f3f3f"}]}
+data modify block ~ ~ ~ Items[{Slot:19b}] set from entity @s data.fathoms.stored_fuel
+data remove entity @s data.fathoms.stored_fuel

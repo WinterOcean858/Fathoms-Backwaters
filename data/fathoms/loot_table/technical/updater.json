@@ -1,0 +1,309 @@
+{
+  "pools": [
+    {
+      "entries": [
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/cod","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":{"items":"minecraft:cod"}}}},{"condition":"minecraft:inverted","term":{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":{"predicates":{"minecraft:custom_data":{"fathoms":{}}}}}}}},{"condition":"minecraft:inverted","term":{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":{"predicates":{"minecraft:custom_data":{"smithed":{"ignore":{}}}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/wispy_cod","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "wispy_cod"}}}}}}}]},
+        
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/salmon","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":{"items":"minecraft:salmon"}}}},{"condition":"minecraft:inverted","term":{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":{"predicates":{"minecraft:custom_data":{"fathoms":{}}}}}}}},{"condition":"minecraft:inverted","term":{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":{"predicates":{"minecraft:custom_data":{"smithed":{"ignore":{}}}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/torn_salmon","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "torn_salmon"}}}}}}}]},
+        
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/pufferfish","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":{"items":"minecraft:pufferfish"}}}},{"condition":"minecraft:inverted","term":{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":{"predicates":{"minecraft:custom_data":{"fathoms":{"fish":{}}}}}}}}},{"condition":"minecraft:inverted","term":{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":{"predicates":{"minecraft:custom_data":{"smithed":{"ignore":{}}}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/shimmerspine_pufferfish","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "shimmerspine_pufferfish"}}}}}}}]},
+        
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/clownfish","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":{"items":"minecraft:tropical_fish"}}}},{"condition":"minecraft:inverted","term":{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":{"predicates":{"minecraft:custom_data":{"fathoms":{"fish":{}}}}}}}}},{"condition":"minecraft:inverted","term":{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":{"predicates":{"minecraft:custom_data":{"smithed":{"ignore":{}}}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/jesterfish","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "jesterfish"}}}}}}}]},
+        
+        {"type":"minecraft:loot_table","value":"fathoms:items/cooked_fish","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":{"items":"minecraft:cooked_cod"}}}},{"condition":"minecraft:inverted","term":{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":{"predicates":{"minecraft:custom_data":{"fathoms":{"id":"cooked_fish"}}}}}}}},{"condition":"minecraft:inverted","term":{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":{"predicates":{"minecraft:custom_data":{"smithed":{"ignore":{}}}}}}}}}]},
+        
+        {"type":"minecraft:loot_table","value":"fathoms:items/aberrated_cooked_fish","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":{"items":"minecraft:cooked_salmon"}}}},{"condition":"minecraft:inverted","term":{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":{"predicates":{"minecraft:custom_data":{"fathoms":{"id":"aberrated_cooked_fish"}}}}}}}},{"condition":"minecraft:inverted","term":{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":{"predicates":{"minecraft:custom_data":{"smithed":{"ignore":{}}}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/carp","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "carp"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/bass","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "bass"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/catfish","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "catfish"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/trout","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "trout"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/bream","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "bream"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/walleye","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "walleye"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/minnow","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "minnow"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/tuna","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "tuna"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/red_snapper","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "red_snapper"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/halibut","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "halibut"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/tilapia","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "tilapia"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/shrimp","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "shrimp"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/anglerfish","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "anglerfish"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/eel","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "eel"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/perch","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "perch"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/pike","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "pike"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/char","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "char"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/flounder","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "flounder"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/gar","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "gar"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/arapaima","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "arapaima"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/koi","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "koi"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/angelfish","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "angelfish"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/amberjack","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "amberjack"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/lobster","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "lobster"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/blue_lobster","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "blue_lobster"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/pupfish","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "pupfish"}}}}}}}]},
+
+        {"type":"minecraft:item","name":"minecraft:sculk_vein","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "tripodfish"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/man_faced_carp","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "man_faced_carp"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/bottomless_bass","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "bottomless_bass"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/obsidian_catfish","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "obsidian_catfish"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/mouthful_trout","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "mouthful_trout"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/gleaming_bream","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "gleaming_bream"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/lobotom_eye","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "lobotom_eye"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/spider_minnow","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "spider_minnow"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/sporing_tuna","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "sporing_tuna"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/eyeballer_jones","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "eyeballer_jones"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/crystal_halibut","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "crystal_halibut"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/radiant_tilapia","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "radiant_tilapia"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/ghost_shrimp","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "ghost_shrimp"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/tanglerfish","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "tanglerfish"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/volt_eel","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "volt_eel"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/feathered_perch","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "feathered_perch"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/gnashing_pike","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "gnashing_pike"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/charred_char","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "charred_char"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/floundry","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "floundry"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/scarred_gar","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "scarred_gar"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/flayed_arapaima","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "flayed_arapaima"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/decomposing_koi","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "decomposing_koi"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/ichthys","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "ichthys"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/entombed_amberjack","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "entombed_amberjack"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/unsightly_mass","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "unsightly_mass"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/nautilurk","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "nautilurk"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/carcinomalocaris","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "carcinomalocaris"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/compatibility/aberration/bronzejaw_swordfish","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "bronzejaw_swordfish"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/grouper","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "grouper"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/consumed_grouper","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "consumed_grouper"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/haddock","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "haddock"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/anguished_haddock","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "anguished_haddock"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/wreckfish","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "wreckfish"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/moby_wreck","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "moby_wreck"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/coelacanth","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "coelacanth"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/bedazzling_coelacanth","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "bedazzling_coelacanth"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/gildgill","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "gildgill"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/caesarmaw","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "caesarmaw"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/caesarmaw","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "unbound_caesarmaw"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/corrupt_carp","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "corrupt_carp"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/crazed_carp","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "crazed_carp"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/blind_bass","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "blind_bass"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/fish/aberration/benthic_bass","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "benthic_bass"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/tell_tale_heart","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "tell_tale_heart"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/roe","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "roe"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/lobster_tail","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "lobster_tail"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/sacrificial_knife","conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "sacrificial_knife"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/ornate_tool/cleaver","conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "ornate_cleaver"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/ornate_tool/netherite/cleaver","conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "netherite_ornate_cleaver"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/coffer/tarnished","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "tarnished_coffer"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/coffer/caliginous","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "caliginous_coffer"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/aberration_idol/crumbly","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "crumbly_aberration_idol"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/aberration_idol/eroded","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "eroded_aberration_idol"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/aberration_idol/rugged","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "rugged_aberration_idol"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/sunken_key","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "sunken_key"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/dredging_apparatus","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "dredging_apparatus"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/nautilus_siphon","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "nautilus_siphon"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/raw_fish","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "fish_fillet"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/bait/chum","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "chum"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/bait/sugar_bait","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "sugar_bait"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/bait/anglure","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "anglure"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/bait/bejeweled_magnet","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "bejeweled_magnet"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/bamboo_fishing_rod","conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "bamboo_fishing_rod"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/futile_pendant","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:score","target":"this","score":"thallium.dummy"}}],"conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "futile_pendant"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/tome/reeling","conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "mystic_tome"}}}}}}}]},
+
+        {"type":"minecraft:loot_table","value":"fathoms:items/tome/bulldozing","conditions":[{"condition":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"contents":
+        {"predicates": {"custom_data": {"fathoms":{"id": "mystic_tome"}}}}}}}]}
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

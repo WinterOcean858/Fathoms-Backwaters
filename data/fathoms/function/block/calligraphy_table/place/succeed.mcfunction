@@ -1,0 +1,3 @@
+execute align xyz positioned ~0.5 ~0.5 ~0.5 summon item_display run function fathoms:block/calligraphy_table/place/as_item_display
+
+setblock ~ ~ ~ minecraft:barrel[facing=up]{components:{"minecraft:custom_data":{fathoms:{id:"calligraphy_table"}}},CustomName:[{"text":"bac","font":"fathoms:calligraphy_table","color":"white"},{"translate":"item.fathoms.calligraphy_table","font":"minecraft:default","color":"#3f3f3f"}]}

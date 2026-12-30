@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:poisonous_potato",
+      "components": {
+        "minecraft:item_model": "fathoms:futile_pendant"
+      }
+    },
+    "title": {
+      "translate": "advancements.fathoms.nautical.thaw_wishing_well.title"
+    },
+    "description": [
+      {
+        "translate": "advancements.fathoms.nautical.thaw_wishing_well.description"
+      },
+	  "\n\n",
+	  [
+	    {
+          "text": "0 ",
+		  "color": "white",
+		  "font": "fathoms:icon"
+        },
+        {
+          "translate": "ui.fathoms.title",
+          "color": "white",
+		  "font": "fathoms:tooltip"
+        }
+	  ]
+    ],
+    "frame": "goal",
+    "hidden": false
+  },
+  "parent": "fathoms:nautical/open_coffer",
+  "criteria": {
+    "impossible": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

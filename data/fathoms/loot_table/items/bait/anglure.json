@@ -1,0 +1,87 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:poisonous_potato"
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:set_components",
+          "components": {
+            "minecraft:item_name": {
+              "translate": "item.fathoms.anglure"
+            },
+            "minecraft:lore": [
+              [
+                {
+                  "text": "0 ",
+                  "color": "white",
+                  "font": "fathoms:icon",
+                  "italic": false
+                },
+                {
+                  "translate": "ui.fathoms.title",
+                  "color": "white",
+                  "font": "fathoms:tooltip",
+                  "italic": false
+                }
+              ],
+			  "",
+              {
+                "translate": "item.modifiers.hand",
+                "color": "gray",
+                "italic": false
+              },
+              {
+                "translate": "attribute.modifier.equals.1",
+                "italic": false,
+                "color": "#42a2b6",
+                "with": [
+                  " 30",
+                  {
+                    "translate": "attribute.fathoms.bait_consumption_chance"
+                  }
+                ]
+              },
+              {
+                "translate": "attribute.modifier.plus.0",
+                "italic": false,
+                "color": "#42a2b6",
+                "with": [
+                  "1",
+                  {
+                    "translate": "attribute.fathoms.aberration_chance"
+                  }
+                ]
+              }
+            ],
+            "minecraft:custom_data": {
+              "fathoms": {
+                "id": "anglure",
+				"bait": {
+				  "sound": "fathoms:item.fishing_rod.cast.bait",
+				  "consumption_chance": 0.3
+				}
+              },
+              "smithed": {
+                "ignore": {
+                  "functionality": true,
+                  "crafting": true
+                }
+              }
+            },
+            "minecraft:item_model": "fathoms:bait/anglure",
+            "minecraft:tooltip_style": "fathoms:fathoms",
+            "minecraft:rarity": "uncommon",
+            "!minecraft:consumable": {}
+          }
+        }
+      ]
+    }
+  ]
+}
